@@ -24,7 +24,7 @@ A software developer with a passion for programming, continuous learning, and ex
 
 ### 🚀 Notable Projects
 
-**Project: Larissa Aesthetic Center**
+**🏥 Project: Larissa Aesthetic Center**
 
 Integrated Clinic Management System
 🔗 [Larissa - Healthcare](https://horus.co.id/portofolio)
@@ -47,8 +47,9 @@ A web-based application designed to simplify florist operations, inventory manag
 
 ### 🤝 How to Reach Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://rgbuana.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rifqigenta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifqi-genta-buana-8b2971226/)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rifqigentayt@gmail.com)
 
 ---
 
