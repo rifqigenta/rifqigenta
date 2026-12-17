@@ -13,18 +13,17 @@ I'm a Software Developer from Indonesia who enjoys building web applications, bu
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Frontend Development**
-
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Database**
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -35,14 +34,8 @@ I'm a Software Developer from Indonesia who enjoys building web applications, bu
 **Fullstack Developer — PT Horus Technology**
 
 **Project: Larissa Aesthetic Center**
-
-- Contributed to the development of ERP and business automation applications.
-- Developed self-service registration and treatment selection interfaces.
-- Built real-time queue monitoring and synchronization features using WebSocket and Socket.IO.
-- Contributed to Larissa V2, an employee application supporting multiple operational roles.
-- Developed frontend interfaces, managed application state, integrated APIs, and contributed to backend services and business logic.
-
-**Technologies:** `Vue.js` `TypeScript` `Python` `PostgreSQL` `Socket.IO`
+Integrated Clinic Management System
+🔗 [Larissa - Healthcare](https://horus.co.id/portofolio)
 
 ---
 
@@ -51,15 +44,7 @@ I'm a Software Developer from Indonesia who enjoys building web applications, bu
 **🌸 Reine — Florist Management Platform**
 
 A web-based application designed to simplify florist operations, inventory management, and bouquet production workflows.
-
-- Material inventory and stock management.
-- Bouquet recipes and material requirements.
-- Purchase order and stock update workflows.
-- Responsive interface for daily business operations.
-
-**Tech Stack:** `Next.js` `TypeScript` `FastAPI` `PostgreSQL`
-
-🔗 [View Repository](https://github.com/rifqigenta/reine-public)
+🔗 [Reine Florist](https://github.com/rifqigenta/reine-public)
 
 ---
 
