@@ -47,9 +47,9 @@ A web-based application designed to simplify florist operations, inventory manag
 
 ### 🤝 How to Reach Me
 
-[![](https://img.shields.io/badge/LinkedIn-**LinkedIn**-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifqi-genta-buana-8b2971226/)
+![(https://img.shields.io/badge/LinkedIn-**LinkedIn**-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifqi-genta-buana-8b2971226/)
 
-[![](https://img.shields.io/badge/Email-**M**_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rifqigentayt@gmail.com)
+![(https://img.shields.io/badge/Email-**M**_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rifqigentayt@gmail.com)
 
 ---
 
