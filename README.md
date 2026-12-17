@@ -24,15 +24,13 @@ A software developer with a passion for programming, continuous learning, and ex
 
 ### 🚀 Notable Projects
 
-**🏥 Project: Larissa Aesthetic Center**
+- **🏥 Larissa Aesthetic Center**
+  Integrated Clinic Management System
+  🔗 [Larissa - Healthcare](https://horus.co.id/portofolio)
 
-Integrated Clinic Management System
-🔗 [Larissa - Healthcare](https://horus.co.id/portofolio)
-
-**🌸 Reine — Florist Management Platform**
-
-A web-based application designed to simplify florist operations, inventory management, and bouquet production workflows.
-🔗 [Reine Florist](https://github.com/rifqigenta/reine-public)
+- **🌸 Reine — Florist Management Platform**
+  A web-based application designed to simplify florist operations, inventory management, and bouquet production workflows.
+  🔗 [Reine Florist](https://github.com/rifqigenta/reine-public)
 
 ---
 
